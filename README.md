@@ -1,3 +1,15 @@
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4f0122d1-aaa3-4195-8ec9-c26223949682"
+    width="100%"
+    alt="Abhishek Vishwakarma - MERN Stack Developer"
+  />
+</p>
+
+
+
+
 # 👋 Hi, I'm Abhishek Vishwakarma
 
 ### 💻 MERN Stack Developer | Full Stack Web Developer
