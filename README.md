@@ -26,7 +26,7 @@ I'm a Computer Science & Engineering graduate passionate about developing modern
 - 🧠 Neurova---Digital-Mental-Health-Platform-with-Artificial-Intelligence
 
 ### 📫 Connect With Me
-- LinkedIn: [YOUR_LINKEDIN_URL](https://www.linkedin.com/in/abhishek-vishwakarma-2a805a26a/)
+- LinkedIn: (https://www.linkedin.com/in/abhishek-vishwakarma-2a805a26a/)
 - Portfolio: YOUR_PORTFOLIO_URL
 
 ⭐ Thanks for visiting my profile!
